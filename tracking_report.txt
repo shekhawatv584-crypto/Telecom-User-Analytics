@@ -1,0 +1,11 @@
+
+Project: TellCo Customer Satisfaction
+Run ID: b08f6f5f3851407dbf8484d7b049963f
+Experiment: TellCo_Satisfaction
+Status: FINISHED
+Start Time: 1796057359778
+End Time: 1796057415819
+
+Data Source: Telecom xDR Dataset
+Model: Random Forest Regressor
+Metrics: {'MAE': 0.002009525850141849, 'R2': 0.9989001750121059, 'RMSE': 0.004590474602545917}
